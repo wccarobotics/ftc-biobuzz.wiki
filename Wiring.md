@@ -40,10 +40,10 @@
 | Port | Description | Device | Name |
 | ---- | ----------- | ------ | ---- |
 | Batt | Battery | Batt | Battery / Power Switch |
-| M0 | Motor 0 | LM | Left Drive Motor |
-| E0 | Motor 0 Encoder | LE | Left Drive Motor Encoder |
-| M1 | Motor 1 | RM | Right Drive Motor |
-| E1 | Motor 1 Encoder | RE | Right Drive Motor Encoder |
+| M0 | Motor 0 | RM | Right Drive Motor |
+| E0 | Motor 0 Encoder | RE | Right Drive Motor Encoder |
+| M1 | Motor 1 | LM | Left Drive Motor |
+| E1 | Motor 1 Encoder | LE | Left Drive Motor Encoder |
 | M2 | Motor 2 | IM | Intake Motor |
 | E2 | Motor 2 Encoder | IE | Intake Motor Encoder|
 | M3 | Motor 3 | FM | Flywheel Motor |
