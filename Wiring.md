@@ -48,9 +48,9 @@
 | E2 | Motor 2 Encoder | IE | Intake Motor Encoder|
 | M3 | Motor 3 | FM | Flywheel Motor |
 | E3 | Motor 3 Encoder | FE | Flywheel Motor Encoder |
-| S0 | Servo 0 | LIS | Left Intake Servo |
-| S2 | Servo 2 | RIS | Right Intake Servo |
-| S4 | Servo 4 | WS | Windmill Servo |
+| S1 | Servo 1 | LIS | Left Intake Servo |
+| S3 | Servo 3 | FF | Flywheel Feeder |
+| S5 | Servo 5 | RIF | Right Intake Feeder |
 
 
 
