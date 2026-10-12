@@ -1,4 +1,4 @@
-# 9/22/2026
+# 9/24/2026
 
 - Practiced driving robot, and shooting artifacts
 - Made list of ideas for robot
@@ -14,3 +14,8 @@
   - Better transfer
   - Better Launcher
 - Also noticed incorrect construction of polycarb plates holding ramp.  Fixed
+
+# 10/8/2026
+
+- Built and tested launcher using 3D printed ramp.  Seemed to have pretty high throughput and accuracy
+- Started strafer chassis disassembly to build robot using Mecanum wheels, 3d printed ramp.  Also plan to experiment with a better transfer.
