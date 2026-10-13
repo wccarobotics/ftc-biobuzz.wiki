@@ -19,3 +19,8 @@
 
 - Built and tested launcher using 3D printed ramp.  Seemed to have pretty high throughput and accuracy
 - Started strafer chassis disassembly to build robot using Mecanum wheels, 3d printed ramp.  Also plan to experiment with a better transfer.
+
+# 10/12/2026
+
+- Taking apart strafer chassis, starting to build Mecanum Starter Bot base
+- Part organization
