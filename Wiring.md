@@ -58,20 +58,20 @@
 | Port | Description | Device | Name |
 | ---- | ----------- | ------ | ---- |
 | Batt | Battery | Batt | Battery / Power Switch |
-| M0 | Motor 0 | RFD | Right Front Drive Motor |
-| E0 | Motor 0 Encoder | RFE | Right Front Drive Motor Encoder |
-| M1 | Motor 1 | RBM | Right Back Drive Motor |
-| E1 | Motor 1 Encoder | RBE | Right Back Drive Motor Encoder |
-| M2 | Motor 2 | IM | Intake Motor |
-| E2 | Motor 2 Encoder | IE | Intake Motor Encoder|
+| M0 | Motor 0 | LFD | Left Front Drive Motor |
+| E0 | Motor 0 Encoder | LFE | Left Front Drive Motor Encoder |
+| M1 | Motor 1 | RBM | LBD | Left Back Drive Motor |
+| E1 | Motor 1 Encoder | LBE | Left Back Drive Motor Encoder |
+| M2 | Motor 2 | FW | Flywheel Motor |
+| E2 | Motor 2 Encoder | FWE | Flywheel Motor Encoder |
 | S1 | Servo 1 | RIF | Right Intake Servo|
-| S3 | Servo 3 | FF | Flywheel Feeder Servo (Windmill) |
-| XM0 | Expansion Hub Motor 0 | LFD | Left Front Drive Motor|
-| XE0 | Expansion Hub Motor 0 Encoder | LFE | Left Front Drive Motor Encoder |
-| XM1 | Expansion Hub Motor 1 | LBD | Left Back Drive Motor|
-| XE1 | Expansion Hub Motor 1 Encoder | LBE | Left Back Drive Motor Encoder |
-| XM2 | Expansion Hub Motor 2 | FW | Flywheel Motor|
-| XE2 | Expansion Hub Motor 2 Encoder | FWE| Flywheel Motor Encoder |
-| XS1 | Expansion Hub Servo 1 | LIS | Left Intake Servo |
+| S3 | Servo 3 | FF | LIS | Left Intake Servo |
+| XM0 | Expansion Hub Motor 0 | RFD | Right Front Drive Motor |
+| XE0 | Expansion Hub Motor 0 Encoder | RFE | Right Front Drive Motor Encoder |
+| XM1 | Expansion Hub Motor 1 | Right Back Drive Motor |
+| XE1 | Expansion Hub Motor 1 Encoder | RBE | Right Back Drive Motor Encoder |
+| XM2 | Expansion Hub Motor 2 | IM | Intake Motor |
+| XE2 | Expansion Hub Motor 2 Encoder | IE | Intake Motor Encoder |
+| XS1 | Expansion Hub Servo 1 | Flywheel Feeder Servo (Windmill) |
 
 
