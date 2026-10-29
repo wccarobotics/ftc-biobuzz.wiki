@@ -60,7 +60,7 @@
 | Batt | Battery | Batt | Battery / Power Switch |
 | M0 | Motor 0 | LFD | Left Front Drive Motor |
 | E0 | Motor 0 Encoder | LFE | Left Front Drive Motor Encoder |
-| M1 | Motor 1 | RBM | LBD | Left Back Drive Motor |
+| M1 | Motor 1 | LBD | Left Back Drive Motor |
 | E1 | Motor 1 Encoder | LBE | Left Back Drive Motor Encoder |
 | M2 | Motor 2 | FW | Flywheel Motor |
 | E2 | Motor 2 Encoder | FWE | Flywheel Motor Encoder |
