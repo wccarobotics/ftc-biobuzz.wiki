@@ -66,12 +66,15 @@
 | E2 | Motor 2 Encoder | RFE | Right Front Drive Motor Encoder |
 | M3 | Motor 3 | RBD | Right Back Drive Motor |
 | M3 | Motor 3 Encoder | RBE | Right Back Drive Motor Encoder |
+| S0 | Servo 0 | LTS | Left Transfer Servo |
 | S1 | Servo 1 | LIS | Left Intake Servo |
+| S3 | Servo 3 | LFS | Left Feeder Servo |
 | XM0 | Expansion Hub Motor 0 | FW | Flywheel Motor |
 | XE0 | Expansion Hub Motor 0 Encoder | FWE | Flywheel Motor Encoder |
 | XM2 | Expansion Hub Motor 2 | IM | Intake Motor |
 | XE2 | Expansion Hub Motor 2 Encoder | IE | Intake Motor Encoder |
+| XS0 | Expansion Hub Servo 0 | RTS | Right Transfer Servo |
 | XS1 | Expansion Hub Servo 1 | RIF | Right Intake Servo |
-| XS3 | Expansion Hub Servo 3 | FF | Flywheel Feeder Servo (Windmill) |
+| XS3 | Expansion Hub Servo 3 | RFS | Right Feeder Servo |
 
 
